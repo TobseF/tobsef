@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="56" viewBox="0 0 440 56" role="img" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif">
+  <title>LÜCK Ersatzteil 3D Modell</title><desc>3D-Modell für ein Ersatzteil des Kinderspiels Steck LÜCK</desc>
+  <defs><clipPath id="tile-sm-lueck-spare-part-3d-model"><rect x="10" y="10" width="36" height="36" rx="9"/></clipPath></defs>
+  <rect x="0.5" y="0.5" width="439" height="55" rx="12" fill="#151b23" stroke="#2a313c" stroke-width="1"/>
+  <rect x="10" y="10" width="36" height="36" rx="9" fill="#16293d"/>
+  <g clip-path="url(#tile-sm-lueck-spare-part-3d-model)"><svg x="10" y="10" width="36" height="36" viewBox="0 0 1024 1024" preserveAspectRatio="xMidYMid meet" overflow="visible"><g id="inner-walls">
+    <path d="M 168,442 L 512,199 L 512,291 L 233.1,488 Z" fill="#4E1899" id="inner-wall-left" />
+    <path d="M 512,199 L 856,442 L 790.9,488 L 512,291 Z" fill="#3B0F7A" id="inner-wall-right" />
+  </g><g id="outer-walls">
+    <path d="M 37.5,442 Q 37.5,452.95 53.0,463.9 L 481.0,766.1 Q 496.5,777.05 512,777.05 L 512,869.05 Q 496.5,869.05 481.0,858.1 L 53.0,555.9 Q 37.5,544.95 37.5,534 Z" fill="#742BC7" id="outer-wall-left" />
+    <path d="M 512,777.05 Q 527.5,777.05 543.0,766.1 L 971.0,463.9 Q 986.5,452.95 986.5,442 L 986.5,534 Q 986.5,544.95 971.0,555.9 L 543.0,858.1 Q 527.5,869.05 512,869.05 Z" fill="#5F1FB0" id="outer-wall-right" />
+  </g><g id="top-face">
+    <path d="M 481.0,117.9 Q 512,96 543.0,117.9 L 971.0,420.1 Q 1002,442 971.0,463.9 L 543.0,766.1 Q 512,788 481.0,766.1 L 53.0,463.9 Q 22,442 53.0,420.1 Z M 512,199 L 168,442 L 512,685 L 856,442 Z" fill="#9D50F3" fill-rule="evenodd" id="top-face-base" />
+    <path d="M 37.5,442 Q 37.5,431.05 53.0,420.1 L 481.0,117.9 Q 496.5,106.95 512,106.95 L 512,199 L 168,442 Z" fill="#AA61FA" id="top-facet-nw" />
+    <path d="M 512,106.95 Q 527.5,106.95 543.0,117.9 L 971.0,420.1 Q 986.5,431.05 986.5,442 L 856,442 L 512,199 Z" fill="#9F53F5" id="top-facet-ne" />
+    <path d="M 37.5,442 L 168,442 L 512,685 L 512,777.05 Q 496.5,777.05 481.0,766.1 L 53.0,463.9 Q 37.5,452.95 37.5,442 Z" fill="#9447EB" id="top-facet-sw" />
+    <path d="M 986.5,442 Q 986.5,452.95 971.0,463.9 L 543.0,766.1 Q 527.5,777.05 512,777.05 L 512,685 L 856,442 Z" fill="#893CE0" id="top-facet-se" />
+  </g><g id="corner-highlight">
+    <path d="M 944.0,401.0 L 971.0,420.1 Q 986.5,431.05 986.5,442 Q 986.5,447.48 982.63,452.95" fill="none" id="cyan-corner-arc" stroke="#14EEFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.5" />
+    <path d="M 948.0,403.85 L 971.0,420.1 Q 986.5,431.05 986.5,442 Q 986.5,446.5 983.5,450.8" fill="none" id="cyan-corner-core" stroke="#99FCFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" />
+  </g></svg></g>
+  <text x="58" y="23" font-size="13" font-weight="650" letter-spacing="-0.1" fill="#e6edf3">LÜCK Ersatzteil 3D Modell</text>
+  <text x="430" y="40" font-size="11.5" text-anchor="end" fill="#8b949e">1</text>
+  <g transform="translate(405.606,29.36) scale(0.542)"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.4L12 17.4 6.2 20.4l1.1-6.4L2.6 9.4l6.5-.9z" fill="#8b949e"/></g>
+  <text x="58" y="40" font-size="11.5" fill="#9198a1">3D-Modell für ein Ersatzteil des Kinderspiels Steck LÜCK</text>
+</svg>

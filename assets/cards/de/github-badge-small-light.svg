@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="56" viewBox="0 0 440 56" role="img" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif">
+  <title>GitHub Badge</title><desc>GitHub-Badge, das die Anzahl der Repositories zählt</desc>
+  <defs><clipPath id="tile-sm-github-badge"><rect x="10" y="10" width="36" height="36" rx="9"/></clipPath></defs>
+  <rect x="0.5" y="0.5" width="439" height="55" rx="12" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+  <rect x="10" y="10" width="36" height="36" rx="9" fill="#fbf5cf"/>
+  <g clip-path="url(#tile-sm-github-badge)"><svg x="10" y="10" width="36" height="36" viewBox="0 0 1024 1024" preserveAspectRatio="xMidYMid meet" overflow="visible"><defs>
+    <filter color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" height="140%" id="cyan-glow" width="140%" x="-20%" y="-20%">
+      <feGaussianBlur in="SourceGraphic" result="blur1" stdDeviation="18" />
+      <feGaussianBlur in="SourceGraphic" result="blur2" stdDeviation="6" />
+      <feMerge>
+        <feMergeNode in="blur1" />
+        <feMergeNode in="blur2" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" height="140%" id="badge-shadow" width="140%" x="-20%" y="-20%">
+      <feDropShadow dx="0" dy="18" flood-color="#020617" flood-opacity="0.45" stdDeviation="18" />
+    </filter>
+  </defs><g filter="url(#badge-shadow)" id="ribbon-tails">
+    
+    <polygon fill="#1E293B" points="310,675 130,845 245,845 295,940 430,785" stroke="#334155" stroke-linejoin="round" stroke-width="14" />
+    
+    <polygon fill="#090E1A" points="310,675 430,785 372,742" />
+
+    
+    <polygon fill="#1E293B" points="714,675 894,845 779,845 729,940 594,785" stroke="#334155" stroke-linejoin="round" stroke-width="14" />
+    
+    <polygon fill="#090E1A" points="714,675 594,785 652,742" />
+  </g><g filter="url(#badge-shadow)" id="dark-slate-shield">
+    
+    <path d="M 484 86              Q 512 70 540 86              L 832 254              Q 860 270 860 302              L 860 638              Q 860 670 832 686              L 540 854              Q 512 870 484 854              L 192 686              Q 164 670 164 638              L 164 302              Q 164 270 192 254 Z" fill="#0F172A" stroke="#334155" stroke-linejoin="round" stroke-width="24" />
+
+    
+    <path d="M 494 128              Q 512 118 530 128              L 794 280              Q 812 290 812 311              L 812 629              Q 812 650 794 660              L 530 812              Q 512 822 494 812              L 230 660              Q 212 650 212 629              L 212 311              Q 212 290 230 280 Z" fill="#162032" stroke="#1E293B" stroke-width="6" />
+  </g><g filter="url(#cyan-glow)" id="git-branch-symbol">
+    
+    <line stroke="#22D3EE" stroke-linecap="round" stroke-width="40" x1="402" x2="402" y1="270" y2="540" />
+    
+    <path d="M 402 475 C 402 385, 622 435, 622 335" fill="none" stroke="#22D3EE" stroke-linecap="round" stroke-width="40" />
+
+    
+    <circle cx="402" cy="270" fill="#22D3EE" r="50" />
+    <circle cx="402" cy="270" fill="#0F172A" r="22" />
+
+    
+    <circle cx="402" cy="540" fill="#22D3EE" r="50" />
+    <circle cx="402" cy="540" fill="#0F172A" r="22" />
+
+    
+    <circle cx="622" cy="335" fill="#22D3EE" r="50" />
+    <circle cx="622" cy="335" fill="#0F172A" r="22" />
+  </g><g id="counter-bars">
+    
+    <rect fill="#22D3EE" height="44" rx="22" width="380" x="322" y="636" />
+    
+    <rect fill="#64748B" height="44" rx="22" width="240" x="322" y="704" />
+  </g></svg></g>
+  <text x="58" y="23" font-size="13" font-weight="650" letter-spacing="-0.1" fill="#1f2328">GitHub Badge</text>
+  <text x="58" y="40" font-size="11.5" fill="#59636e">GitHub-Badge, das die Anzahl der Repositories zählt</text>
+</svg>
